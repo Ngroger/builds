@@ -1,0 +1,77 @@
+{
+  "expo": {
+    "name": "Спасатели",
+    "slug": "rescuersapp",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "version": "1.2.4",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#e13737"
+    },
+    "ios": {
+      "deploymentTarget": "14.0",
+      "supportsTablet": false,
+      "bundleIdentifier": "com.bogdandev3444456.rescuersapp",
+      "buildNumber": "1.2.4",
+      "icon": "./assets/icon-ios.png",
+      "config": {
+        "googleMapsApiKey": "AIzaSyAoeJsYR20gUXEXBtXDM49xoNYByvFAbZg"
+      },
+      "infoPlist": {
+        "NSCameraUsageDescription": "The app requests access to the camera in order to post photos of missing persons or natural disasters.",
+        "NSPhotoLibraryUsageDescription": "The app requests access to your media library in order to upload images for your profile avatar or Rescuer license, as well as to post photos of missing persons or natural disasters.",
+        "NSLocationWhenInUseUsageDescription": "The app requests your geolocation so that rescuers can reach you in the event of an incident. If you are a rescuer, this allows you to notify witnesses of your location relative to the incident and helps you navigate your way to the incident.",
+        "NSUserNotificationUsageDescription": "The app requests access to notifications to provide up-to-date information about incidents, emergencies, and news."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#e13737"
+      },
+      "versionCode": 27,
+      "edgeToEdgeEnabled": true,
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyAoeJsYR20gUXEXBtXDM49xoNYByvFAbZg"
+        }
+      },
+      "package": "com.bogdandev3444456.rescuersapp"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "af90f021-c4c5-4740-9e3b-3536ec2c92ff"
+      }
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "ios": {
+            "backgroundColor": "#E13737",
+            "image": "./assets/spash-icon.png",
+            "imageWidth": 200,
+            "resizeMode": "cover"
+          },
+          "android": {
+            "backgroundColor": "#E13737",
+            "image": "./assets/spash-icon.png",
+            "imageWidth": 200
+          }
+        }
+      ],
+      "expo-asset"
+    ]
+  }
+}

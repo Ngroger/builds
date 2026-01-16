@@ -1,0 +1,704 @@
+{
+    "tariffs": [
+    {
+        "number": 1,
+        "point_A": "Алматы",
+        "point_B": "Абай",
+        "tariff_per_km": 19,
+        "VAT": "12%",
+        "profit_for_TOO": 1.2
+    },
+    {
+        "number": 2,
+        "point_A": "",
+        "point_B": "Акколь",
+        "tariff_per_km": 18,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 3,
+        "point_A": "",
+        "point_B": "Аксай",
+        "tariff_per_km": 18,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 4,
+        "point_A": "",
+        "point_B": "Аксу",
+        "tariff_per_km": 18,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 5,
+        "point_A": "",
+        "point_B": "Актау",
+        "tariff_per_km": 19,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 6,
+        "point_A": "",
+        "point_B": "Актобе",
+        "tariff_per_km": 19,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 7,
+        "point_A": "",
+        "point_B": "Алга",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 8,
+        "point_A": "",
+        "point_B": "Алтай",
+        "tariff_per_km": 19,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 9,
+        "point_A": "",
+        "point_B": "Арал",
+        "tariff_per_km": 19,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 10,
+        "point_A": "",
+        "point_B": "Аркалык",
+        "tariff_per_km": 19,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 11,
+        "point_A": "",
+        "point_B": "Арыс",
+        "tariff_per_km": 19,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 12,
+        "point_A": "",
+        "point_B": "Атбасар",
+        "tariff_per_km": 19,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 13,
+        "point_A": "",
+        "point_B": "Атырау",
+        "tariff_per_km": 19,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 14,
+        "point_A": "",
+        "point_B": "Аягоз",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 15,
+        "point_A": "",
+        "point_B": "Байконыр",
+        "tariff_per_km": 19,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 16,
+        "point_A": "",
+        "point_B": "Балхаш",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 17,
+        "point_A": "",
+        "point_B": "Булаево",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 18,
+        "point_A": "",
+        "point_B": "Державинск",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 19,
+        "point_A": "",
+        "point_B": "Ерейментау",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 20,
+        "point_A": "",
+        "point_B": "Есик",
+        "tariff_per_km": 48,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 21,
+        "point_A": "",
+        "point_B": "Есиль",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 22,
+        "point_A": "",
+        "point_B": "Жанаозен",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 23,
+        "point_A": "",
+        "point_B": "Жанатас",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 24,
+        "point_A": "",
+        "point_B": "Жаркент",
+        "tariff_per_km": 30,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 25,
+        "point_A": "",
+        "point_B": "Жем",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 26,
+        "point_A": "",
+        "point_B": "Жетысай",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 27,
+        "point_A": "",
+        "point_B": "Житикара",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 28,
+        "point_A": "",
+        "point_B": "Зайсан",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 29,
+        "point_A": "Алматы",
+        "point_B": "Казалинск",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 30,
+        "point_A": "",
+        "point_B": "Кандыагаш",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 31,
+        "point_A": "",
+        "point_B": "Караганды",
+        "tariff_per_km": 19,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 32,
+        "point_A": "",
+        "point_B": "Каражал",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 33,
+        "point_A": "",
+        "point_B": "Каратау",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 34,
+        "point_A": "",
+        "point_B": "Каркаралинск",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 35,
+        "point_A": "",
+        "point_B": "Каскелен",
+        "tariff_per_km": 35,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 36,
+        "point_A": "",
+        "point_B": "Кентау",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 37,
+        "point_A": "",
+        "point_B": "Кокшетау",
+        "tariff_per_km": 19,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 38,
+        "point_A": "",
+        "point_B": "Конаев",
+        "tariff_per_km": 35,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 39,
+        "point_A": "",
+        "point_B": "Костанай",
+        "tariff_per_km": 19,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 40,
+        "point_A": "",
+        "point_B": "Косшы",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 41,
+        "point_A": "",
+        "point_B": "Кулсары",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 42,
+        "point_A": "",
+        "point_B": "Курчатов",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 43,
+        "point_A": "",
+        "point_B": "Кызылорда",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 44,
+        "point_A": "",
+        "point_B": "Ленгер",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 45,
+        "point_A": "",
+        "point_B": "Лисаковск",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 46,
+        "point_A": "",
+        "point_B": "Макинск",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 47,
+        "point_A": "",
+        "point_B": "Мамлютка",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 48,
+        "point_A": "",
+        "point_B": "Нур-Султан",
+        "tariff_per_km": 19,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 49,
+        "point_A": "",
+        "point_B": "Павлодар",
+        "tariff_per_km": 19,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 50,
+        "point_A": "",
+        "point_B": "Петропавловск",
+        "tariff_per_km": 19,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 51,
+        "point_A": "",
+        "point_B": "Приозерск",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 52,
+        "point_A": "",
+        "point_B": "Риддер",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 53,
+        "point_A": "",
+        "point_B": "Рудный",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 54,
+        "point_A": "",
+        "point_B": "Сарань",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 55,
+        "point_A": "",
+        "point_B": "Сарканд",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 56,
+        "point_A": "",
+        "point_B": "Сарыагаш",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 57,
+        "point_A": "Алматы",
+        "point_B": "Сатпаев",
+        "tariff_per_km": 26,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 58
+
+    ,
+        "point_A": "",
+        "point_B": "Семей",
+        "tariff_per_km": 19,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 59,
+        "point_A": "",
+        "point_B": "Сергеевка",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 60,
+        "point_A": "",
+        "point_B": "Серебрянск",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 61,
+        "point_A": "",
+        "point_B": "Степногорск",
+        "tariff_per_km": 19,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 62,
+        "point_A": "",
+        "point_B": "Степняк",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 63,
+        "point_A": "",
+        "point_B": "Тайынша",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 64,
+        "point_A": "",
+        "point_B": "Талгар",
+        "tariff_per_km": 35,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 65,
+        "point_A": "",
+        "point_B": "Талдыкорган",
+        "tariff_per_km": 30,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 66,
+        "point_A": "",
+        "point_B": "Тараз",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 67,
+        "point_A": "",
+        "point_B": "Текели",
+        "tariff_per_km": 40,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 68,
+        "point_A": "",
+        "point_B": "Темир",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 69,
+        "point_A": "",
+        "point_B": "Темиртау",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 70,
+        "point_A": "",
+        "point_B": "Тобыл",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 71,
+        "point_A": "",
+        "point_B": "Туркестан",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 72,
+        "point_A": "",
+        "point_B": "Уральск",
+        "tariff_per_km": 19,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 73,
+        "point_A": "",
+        "point_B": "Устькаменогорск",
+        "tariff_per_km": 19,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 74,
+        "point_A": "",
+        "point_B": "Ушарал",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 75,
+        "point_A": "",
+        "point_B": "Уштобе",
+        "tariff_per_km": 35,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 76,
+        "point_A": "",
+        "point_B": "Форт-Шевченко",
+        "tariff_per_km": 19,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 77,
+        "point_A": "",
+        "point_B": "Хромтау",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+
+
+    {
+        "number": 78,
+        "point_A": "",
+        "point_B": "Шалкар",
+        "tariff_per_km": 19,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 79,
+        "point_A": "",
+        "point_B": "Шар",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 80,
+        "point_A": "",
+        "point_B": "Шардара",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 81,
+        "point_A": "",
+        "point_B": "Шахтинск",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 82,
+        "point_A": "",
+        "point_B": "Шемонайха",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 83,
+        "point_A": "",
+        "point_B": "Шу",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 84,
+        "point_A": "",
+        "point_B": "Шымкент",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 85,
+        "point_A": "Алматы",
+        "point_B": "Щучинск",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 86,
+        "point_A": "",
+        "point_B": "Экибастуз",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    },
+    {
+        "number": 87,
+        "point_A": "",
+        "point_B": "Эмба",
+        "tariff_per_km": 20,
+        "VAT": "",
+        "profit_for_TOO": null
+    }
+    ]
+}

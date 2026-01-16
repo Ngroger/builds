@@ -1,0 +1,10 @@
+.git
+.expo
+*.log
+android/app/build
+ios/build
+*.iml
+.idea
+.DS_Store
+__tests__/
+tests/

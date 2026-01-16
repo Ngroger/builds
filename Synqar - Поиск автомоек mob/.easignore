@@ -1,0 +1,17 @@
+# Исключаем жир
+node_modules
+.git
+.expo
+.expo-shared
+*.log
+*.md
+*.DS_Store
+*.tgz
+build
+dist
+coverage
+android/.gradle
+android/.idea
+ios/Pods
+web-build
+*.iml

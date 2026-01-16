@@ -1,0 +1,89 @@
+{
+  "expo": {
+    "name": "Synqar - Поиск автомоек",
+    "slug": "car-washes",
+    "version": "1.1.1",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0F3DF3"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.bogdandev3444456.carwashes",
+      "buildNumber": "1.1.1",
+      "icon": "./assets/icon-ios.png",
+      "config": {
+        "googleMapsApiKey": "AIzaSyAoeJsYR20gUXEXBtXDM49xoNYByvFAbZg"
+      },
+      "infoPlist": {
+        "NSCameraUsageDescription": "'Synqar - Поиск автомоек' requires access to the camera to take profile photos or post car wash listings.",
+        "NSPhotoLibraryUsageDescription": "'Synqar - Поиск автомоек' requires access to the photo library to select a profile picture or upload images for listings.",
+        "NSMotionUsageDescription": "'Synqar - Поиск автомоек' requires access to motion sensors to improve map navigation while moving.",
+        "NSLocationWhenInUseUsageDescription": "'Synqar - Поиск автомоек' requires access to your location to find nearby car washes and build routes.",
+        "NSUserNotificationUsageDescription": "'Synqar - Поиск автомоек' requires access to notifications to inform you about promotions and remind you of wash appointments."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0F3DF3"
+      },
+      "versionCode": 11,
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyAoeJsYR20gUXEXBtXDM49xoNYByvFAbZg"
+        }
+      },
+      "package": "com.bogdandev3444456.carwashes"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "a751d10e-ab48-4bea-8f02-ebd3eec6303c"
+      }
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "ios": {
+            "backgroundColor": "#0F3DF3",
+            "image": "./assets/splash-icon.png",
+            "imageWidth": 200,
+            "resizeMode": "cover"
+          },
+          "android": {
+            "backgroundColor": "#0F3DF3",
+            "image": "./assets/splash-icon.png",
+            "imageWidth": 200
+          }
+        }
+      ],
+      [
+        "expo-sensors",
+        {
+          "motionPermission": "Мобильному приложению SynQar - Поиск автомоек требуется доступ к сенсорам движения телефона"
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "compileSdkVersion": 35,
+            "targetSdkVersion": 35,
+            "buildToolsVersion": "35.0.0"
+          },
+          "ios": {
+            "deploymentTarget": "15.1"
+          }
+        }
+      ]
+    ]
+  }
+}

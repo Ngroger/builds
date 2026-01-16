@@ -1,0 +1,69 @@
+{
+  "expo": {
+    "name": "SelleX - Маркетплейс",
+    "slug": "aqtas",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "version": "2.6.6",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#26CFFF"
+    },
+    "ios": {
+      "deploymentTarget": "14.0",
+      "supportsTablet": false,
+      "bundleIdentifier": "com.bogdandev3444456.aqtas",
+      "buildNumber": "2.6.6",
+      "icon": "./assets/icon-ios.png",
+      "config": {
+        "googleMapsApiKey":  "AIzaSyAoeJsYR20gUXEXBtXDM49xoNYByvFAbZg"
+      },
+      "infoPlist": {
+        "NSCameraUsageDescription": "We require access to your camera to allow users to take and upload photos for product listings, user reviews, and profile pictures.",
+        "NSPhotoLibraryUsageDescription": "We require access to your photo library so users can select existing images to upload for their products, reviews, and profiles.",
+        "NSLocationWhenInUseUsageDescription": "We use your location to display relevant nearby services, enhance search results, and help you autofill your address during product listing or profile setup."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#26CFFF"
+      },
+      "versionCode": 29,
+      "package": "com.bogdandev3444456.aqtas"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "7fad48ab-d7cc-4664-9516-5cef055527dc"
+      }
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "ios": {
+            "backgroundColor": "#26CFFF",
+            "image": "./assets/splash-icon.png",
+            "imageWidth": 200,
+            "resizeMode": "cover"
+          },
+          "android": {
+            "backgroundColor": "#26CFFF",
+            "image": "./assets/splash-icon.png",
+            "imageWidth": 200
+          }
+        }
+      ]
+    ]
+  }
+}

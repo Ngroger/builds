@@ -1,0 +1,53 @@
+{
+    "weight": [
+        {
+        "number": 1,
+        "payload_capacity": "до 2х тонн",
+        "tariff_per_km": 200,
+        "VAT": "12%",
+        "profit_for_TOO": 1.2
+        },
+        {
+        "number": 2,
+        "payload_capacity": "до 3х тонн",
+        "tariff_per_km": 230,
+        "VAT": "",
+        "profit_for_TOO": null
+        },
+        {
+        "number": 3,
+        "payload_capacity": "до 5ти тонн",
+        "tariff_per_km": 250,
+        "VAT": "",
+        "profit_for_TOO": null
+        },
+        {
+        "number": 4,
+        "payload_capacity": "до 7ми тонн",
+        "tariff_per_km": 280,
+        "VAT": "",
+        "profit_for_TOO": null
+        },
+        {
+        "number": 5,
+        "payload_capacity": "до 10ти тонн",
+        "tariff_per_km": 300,
+        "VAT": "",
+        "profit_for_TOO": null
+        },
+        {
+        "number": 6,
+        "payload_capacity": "до 18ти тонн",
+        "tariff_per_km": 380,
+        "VAT": "",
+        "profit_for_TOO": null
+        },
+        {
+        "number": 7,
+        "payload_capacity": "не габбаритные",
+        "tariff_per_km": 1000,
+        "VAT": "",
+        "profit_for_TOO": null
+        }
+    ]
+}

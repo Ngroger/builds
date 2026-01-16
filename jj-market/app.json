@@ -1,0 +1,80 @@
+{
+  "expo": {
+    "name": "JJ Market",
+    "slug": "jj-market",
+    "version": "1.0.2",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#B367E5"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.bogdandev3444456.jjmarket",
+      "buildNumber": "1.0.5",
+      "icon": "./assets/icon-ios.png",
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app needs access to your camera to take photos.",
+        "NSPhotoLibraryUsageDescription": "This app needs access to your photo library to select images."
+      },
+      "config": {
+        "googleMapsApiKey":  "AIzaSyAoeJsYR20gUXEXBtXDM49xoNYByvFAbZg"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#B367E5"
+      },
+      "versionCode": "5",
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyAoeJsYR20gUXEXBtXDM49xoNYByvFAbZg"
+        }
+      },
+      "package": "com.bogdandev3444456.jjmarket"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "0e8329de-4044-4154-b872-183a16feacb1"
+      }
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Мобильное приложение требует доступ к Вашим фотографиям"
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Приложение JJ-Market требует доступ к Вашему местоположение"
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "ios": {
+            "backgroundColor": "#B367E5",
+            "image": "./assets/splash-icon.png",
+            "imageWidth": 200,
+            "resizeMode": "cover"
+          },
+          "android": {
+            "backgroundColor": "#B367E5",
+            "image": "./assets/splash-icon.png",
+            "imageWidth": 200
+          }
+        }
+      ]
+    ]
+  }
+}
